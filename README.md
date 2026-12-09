@@ -1,4 +1,4 @@
-# Avengers Doomsday Hype Dashboard: Dynamic Tableau Dashboard
+# Avengers Doomsday Hype Dashboard: Tableau
 
 ## Introduction
 
