@@ -22,11 +22,11 @@ Format (Movie/Show/Special)
 Lore and Events
 Average Ticket Price
 Sources:
-https://www.the-numbers.com/movies/franchise/Marvel-Cinematic-Universe
-https://boxofficewatch.com/franchises/marvel-cinematic-universe
-https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
-https://timeline-universe.fandom.com/wiki/Worldwide_Box_Office_(MCU)
-https://www.imdb.com/list/ls505369170/?sort=list_order%2Casc
+* https://www.the-numbers.com/movies/franchise/Marvel-Cinematic-Universe
+* https://boxofficewatch.com/franchises/marvel-cinematic-universe
+* https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films
+* https://timeline-universe.fandom.com/wiki/Worldwide_Box_Office_(MCU)
+* https://www.imdb.com/list/ls505369170/?sort=list_order%2Casc
 
 ### Data Source Preview
 
