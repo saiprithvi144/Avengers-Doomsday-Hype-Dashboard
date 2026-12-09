@@ -89,7 +89,7 @@ Added a minimum and maximum resolution range for both dashboards to make it resp
 
 <img width="1333" height="948" alt="image" src="https://github.com/user-attachments/assets/fa8d8947-6d52-41a2-aebf-8756dcfa598e" />
 
-##Key Insights
+## Key Insights
 
 * There are a total of 62 movies/shows in the whole MCU with 3 Billion Tickets sold and over 35 Billion USD in revenue. The average critic score was 82.1% across all movies and shows.
 * The Key movies and shows to be watched before the Doomsday movie are Endgame, Fantastic Four, Multiverse of Madness, Loki and Wakanda Forever.
